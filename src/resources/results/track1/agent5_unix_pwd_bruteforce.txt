@@ -1,0 +1,1 @@
+C:\Users\novik\Applications\JohnTheRipper\run\john.exe --fork=12 --format=crypt --wordlist=C:\Users\novik\Applications\JohnTheRipper\rockyou.txt --pot=C:\Users\novik\repos\SberCyberHack\src\resources\results\track1\unix-decoded-hashes.txt C:\Users\novik\repos\SberCyberHack\src\commons\util\..\..\resources\results\track1\unix_hashes.txt
